@@ -774,3 +774,19 @@ li.menu-item-has-children:has(ul.sub-menu:empty) { display:none !important; }
 figure:has(img[src*="Home-1536x163-removebg-preview"]),
 .wp-block-image:has(img[src*="Home-1536x163-removebg-preview"]),
 img[src*="Home-1536x163-removebg-preview"] { display:none !important; }
+
+/* Remove In.Corp-branded guide/book cover images (2025 setup, 2023 checklist, tax guide) */
+.wp-block-column:has(img[src*="checklist-mockup"], img[src*="Mockup_Checklist-VN-Business-Setup"], img[src*="Free-Book-Cover-Mockup"]),
+figure:has(img[src*="checklist-mockup"], img[src*="Mockup_Checklist-VN-Business-Setup"], img[src*="Free-Book-Cover-Mockup"]),
+img[src*="checklist-mockup"], img[src*="Mockup_Checklist-VN-Business-Setup"], img[src*="Free-Book-Cover-Mockup"] { display:none !important; }
+
+/* Remove dead social icon links (facebook/linkedin/#) */
+.social-list, .wp-block-social-links { display:none !important; }
+
+/* Remove remaining old-brand branded images (brochures, promos, event banners, article covers) */
+img[src*="InCorp-"], img[src*="incorp-"], img[src*="InCorpx"], img[src*="img-incorp"], img[src*="One-InCorp"], img[src*="InCorp_"],
+figure:has(img[src*="InCorp-"], img[src*="incorp-"], img[src*="InCorpx"], img[src*="img-incorp"], img[src*="One-InCorp"], img[src*="InCorp_"]),
+.wp-block-image:has(img[src*="InCorp-"], img[src*="incorp-"], img[src*="InCorpx"], img[src*="img-incorp"], img[src*="One-InCorp"], img[src*="InCorp_"]),
+.wp-block-column:has(figure img[src*="InCorp-"], figure img[src*="incorp-"], figure img[src*="InCorpx"], figure img[src*="img-incorp"], figure img[src*="One-InCorp"], figure img[src*="InCorp_"]) { display:none !important; }
+.sidebar-ad:has(img[src*="InCorp"], img[src*="incorp"]),
+a:has(> img[src*="InCorp-"], > img[src*="incorp-"], > img[src*="InCorpx"], > img[src*="img-incorp"], > img[src*="One-InCorp"], > img[src*="InCorp_"]) { display:none !important; }
