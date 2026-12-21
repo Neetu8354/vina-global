@@ -735,3 +735,42 @@ section.faq .accordion-area .accordion-item > .faq-cb:checked ~ .question.accord
 [style*="visibility:hidden"], [style*="visibility: hidden"] {
   visibility: visible !important;
 }
+
+/* Hide unverified personnel/expert cards */
+.wp-block-column:has(a[data-type="event_speaker"]),
+.wp-block-image.service-expert,
+article.press-release-item:has(img[src*="Cecilia"],img[src*="Phoebe"],img[src*="jack-nguyen"],img[src*="benny"],img[src*="Jack-Nguyen"],img[src*="Vivie"],img[src*="Anna-Le"],img[src*="Si-Pham"]),
+a[href="/jack-nguyen/index.html"],
+a[href*="/event_speaker/"] { display:none !important; }
+
+/* Remove unverified group stat claims (20k clients / 1500 staff / 30 yrs / 20 partners) */
+.wp-block-columns:has(.wp-block-getwid-image-box.image-box-home) { display:none !important; }
+
+/* Hide archive/related cards whose article was removed (links repointed to /index.html) */
+article.press-release-item:has(a[href="/index.html"]),
+.news-item:has(a[href="/index.html"]),
+.explore.su-posts:has(a[href="/index.html"]),
+.topic-item:has(a[href="/index.html"]),
+article.post:has(a[href="/index.html"]) { display:none !important; }
+
+/* Hide "Verified by" named reviewer block */
+.verified-wrapper-fullwidth { display:none !important; }
+
+/* Hide parent menu items whose submenu is empty or contains only removed staff items */
+li.menu-item-has-children:has(ul.sub-menu li):not(:has(ul.sub-menu li:not(.menu-item-object-team))),
+li.menu-item-level-1:has(ul li):not(:has(ul li:not(.menu-item-object-team))) { display:none !important; }
+li.menu-item-has-children:has(ul.sub-menu:empty) { display:none !important; }
+
+/* Remove inherited group stat cards */
+.ic-list-items,
+.wp-block-column.ic-card-event { display:none !important; }
+
+/* Remove inherited group stat strips */
+.gb-columns.numbers-test,
+.numbers-test { display:none !important; }
+
+/* Remove rebrand banner (implies old-brand continuity) and inherited client-logo strip */
+.incorp-rebrand-banner { display:none !important; }
+figure:has(img[src*="Home-1536x163-removebg-preview"]),
+.wp-block-image:has(img[src*="Home-1536x163-removebg-preview"]),
+img[src*="Home-1536x163-removebg-preview"] { display:none !important; }
