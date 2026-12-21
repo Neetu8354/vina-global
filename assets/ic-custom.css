@@ -83,10 +83,10 @@
 }
 .pagination .page-numbers:hover {
     text-decoration: none;
-    color: #BB2121;
+    color: #0b1f3f;
 }
 .pagination .page-numbers.current {
-    color: #BB2121;
+    color: #0b1f3f;
 }
 .pagination  .next.page-numbers ,
 .pagination .prev.page-numbers {
@@ -101,7 +101,7 @@
 }
 
 .ic-card-event a:hover {
-    color: #BB2121;
+    color: #0b1f3f;
     text-decoration: none;
 }
 
@@ -112,7 +112,7 @@
 .post_time_meta h3 span{
     width: 8px;
     height: 8px;
-    background: #BB2121;
+    background: #0b1f3f;
     border-radius: 50%;
     margin-top: 11px;
     margin-right: 10px;
@@ -128,7 +128,7 @@
 
 .ic-card-speaker a:hover {
     text-decoration: none;
-    color: #bb2121;
+    color: #0b1f3f;
 }
 .ic-card-speaker h3 {
     margin-bottom: 0px;
@@ -146,7 +146,7 @@
     color: #222222;
 }
 .ic-list-insights .bottom-nav-title.get-posts span {
-    color: #BB2121;
+    color: #0b1f3f;
 }
 .explore .explore-boxes{
     margin-bottom: 32px;
@@ -187,7 +187,7 @@
 
 .progress-bar {
     height: 4px;
-    background:  #bb2121;
+    background:  #0b1f3f;
     width: 0%;
 }
 .site-inner article .post-header .post-title h1 {
@@ -207,7 +207,7 @@
 .single .site-inner .post-header h4 {
     margin-top: 1rem;
     margin-bottom: 8px;
-    color: #BB2121;
+    color: #0b1f3f;
     font-size: 18px;
     line-height: 24px;
 }
@@ -354,7 +354,7 @@
 }
 
 .ic-learn-more ul li::marker {
-    color: #BB2121;
+    color: #0b1f3f;
 }
 
 .ic-sidebar #wpj-jtoc {
@@ -393,14 +393,14 @@
     padding: 8px 16px;
     margin: 0px;
     background: transparent;
-    border-color: #BB2121;
+    border-color: #0b1f3f;
 }
 
 .ic-card-faq  i {
     position: absolute;
     right: 0;
     top: 0;
-    color: #BB2121;
+    color: #0b1f3f;
 }
 .ic-card-faq h3.collapsed i {
     transform: rotate(00deg);
@@ -505,7 +505,7 @@
 }
 #form-button .input-group select,
 #form-button .input-group .input-group-append button {
-    background: #bb2121;
+    background: #0b1f3f;
     border: 0px;
     color: #fff;
     padding: 10px;
@@ -547,7 +547,7 @@
 .ic-list-items .ic-card-event span {
     font-size: 32px;
     font-weight: bold;
-    color: #BB2121;
+    color: #0b1f3f;
 }
 .am_grid_col.ic-card-related .explore.su-posts .explore-boxes a.img-link {
     /* background: transparent; */
@@ -625,7 +625,7 @@
     border: 0px;
 }
 #fluentform_62  .ic-submit{
-    background: #bb2121;
+    background: #0b1f3f;
     border: 0px;
     color: #fff;
     padding: 10px;
@@ -657,7 +657,7 @@
 }
 .vietnam-image .ic-terms-category a{
     color: #fff;
-    background: #bb2121;
+    background: #0b1f3f;
     font-size: 16px;
     color: #fff;
     padding: 8px 16px;
@@ -784,7 +784,7 @@
 .ic-top-posts .vietnam-explore a:hover,
 .ic-top-posts .vietnam-post-list .vietnam-two-cols .vietnam-explore a:hover{
     text-decoration: none;
-    color: #bb2121;
+    color: #0b1f3f;
 }
 .ic-top-posts .terms-custom {
     gap: 8px;
@@ -812,7 +812,7 @@
     margin-right: 0px;
 }
 .ic-card-related .explore .explore-boxes .ic-terms-category a {
-    background: #bb2121;
+    background: #0b1f3f;
     color: #ffff;
     text-decoration: none;
     font-size: 18px;

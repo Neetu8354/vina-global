@@ -137,7 +137,7 @@ div.clear {font: 0px Arial;line-height: 0;height: 0;overflow: hidden;clear: both
 .fp_box_1 .top .left {z-index:9;width: 50%;padding: 2% 3%;background-color: #083734;box-sizing: border-box;display: flex;align-items: center}
 .fp_box_1 .top .left .box{width: 100%;font-size: 16px;color: #fff;line-height: 1.8;}
 .fp_box_1 .top .left .box a{margin-top: 20px;display: block;width: 120px;height: 36px;display: flex;align-items: center;justify-content: center;font-size: 16px;color: #fff;background-color: #ef7f2b;border-radius: 10px;}
-.fp_box_1 .top .left .box a:hover{background: #ffb992;color: #0f1514;}
+.fp_box_1 .top .left .box a:hover{background: #c8a04a;color: #0f1514;}
 .fp_box_1 .top .left img {max-width: 100%;}
 .fp_box_1 .top .rii {width: 50%;}
 .fp_box_1 .top .rii img{width: 100%}

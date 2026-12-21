@@ -68,10 +68,10 @@
 }
 #mega-menu-wrap-malaysia-main.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-malaysia-main.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
@@ -296,18 +296,18 @@
 @media only screen and (min-width: 769px) {
   #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item > a.mega-menu-link:focus {
     background: rgba(255, 255, 255, 0);
-    color: #bb2121;
+    color: #0b1f3f;
     font-weight: bold;
     text-decoration: none;
-    border-color: #bb2121;
+    border-color: #0b1f3f;
   }
 }
 #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
@@ -317,10 +317,10 @@
 }
 #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
@@ -954,7 +954,7 @@
   border-color: rgba(0, 0, 0, 0);
 }
 #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Second Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -985,7 +985,7 @@
   display: flex;
 }
 #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Third Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -1016,7 +1016,7 @@
   display: block;
 }
 #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-malaysia-main #mega-menu-malaysia-main > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
   background: white;
@@ -1296,7 +1296,7 @@
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-malaysia-main .mega-menu-toggle + #mega-menu-malaysia-main {
-    background: #bb2121;
+    background: #0b1f3f;
     padding: 10px 10px 10px 10px;
     display: none;
     position: absolute;
@@ -1401,7 +1401,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
 #mega-menu-wrap-malaysia-main .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner, #mega-menu-wrap-malaysia-main .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::before, #mega-menu-wrap-malaysia-main .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::after {
   width: 40px;
   height: 4px;
-  background-color: #bb2121;
+  background-color: #0b1f3f;
   border-radius: 4px;
   position: absolute;
   transition-property: transform;
@@ -1458,7 +1458,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
   }
   .mega-menu-wrap .mega-menu > li.mega-menu-item.red-button > a.mega-menu-link span.red-button-span {
     padding: 10px 15px;
-    background-color: #bb2121;
+    background-color: #0b1f3f;
     color: #FFF;
     border-radius: 8px;
   }
@@ -1608,10 +1608,10 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
 }
 #mega-menu-wrap-main-mega.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-main-mega.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
@@ -1836,18 +1836,18 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
 @media only screen and (min-width: 769px) {
   #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item > a.mega-menu-link:focus {
     background: rgba(255, 255, 255, 0);
-    color: #bb2121;
+    color: #0b1f3f;
     font-weight: bold;
     text-decoration: none;
-    border-color: #bb2121;
+    border-color: #0b1f3f;
   }
 }
 #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
@@ -1857,10 +1857,10 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
 }
 #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
@@ -2494,7 +2494,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
   border-color: rgba(0, 0, 0, 0);
 }
 #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Second Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -2525,7 +2525,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
   display: flex;
 }
 #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Third Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -2556,7 +2556,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
   display: block;
 }
 #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-main-mega #mega-menu-main-mega > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
   background: white;
@@ -2836,7 +2836,7 @@ html.mega-menu-malaysia-main-off-canvas-open #wpadminbar {
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-main-mega .mega-menu-toggle + #mega-menu-main-mega {
-    background: #bb2121;
+    background: #0b1f3f;
     padding: 10px 10px 10px 10px;
     display: none;
     position: absolute;
@@ -2941,7 +2941,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
 #mega-menu-wrap-main-mega .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner, #mega-menu-wrap-main-mega .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::before, #mega-menu-wrap-main-mega .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::after {
   width: 40px;
   height: 4px;
-  background-color: #bb2121;
+  background-color: #0b1f3f;
   border-radius: 4px;
   position: absolute;
   transition-property: transform;
@@ -2998,7 +2998,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
   }
   .mega-menu-wrap .mega-menu > li.mega-menu-item.red-button > a.mega-menu-link span.red-button-span {
     padding: 10px 15px;
-    background-color: #bb2121;
+    background-color: #0b1f3f;
     color: #FFF;
     border-radius: 8px;
   }
@@ -3148,10 +3148,10 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
 }
 #mega-menu-wrap-primary.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-primary.mega-keyboard-navigation > li.mega-menu-item > a.mega-menu-link:focus {
@@ -3376,18 +3376,18 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
 @media only screen and (min-width: 769px) {
   #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item > a.mega-menu-link:focus {
     background: rgba(255, 255, 255, 0);
-    color: #bb2121;
+    color: #0b1f3f;
     font-weight: bold;
     text-decoration: none;
-    border-color: #bb2121;
+    border-color: #0b1f3f;
   }
 }
 #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-toggle-on > a.mega-menu-link {
@@ -3397,10 +3397,10 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
 }
 #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
   background: rgba(255, 255, 255, 0);
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
-  border-color: #bb2121;
+  border-color: #0b1f3f;
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-menu-item > a.mega-menu-link, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-menu-ancestor > a.mega-menu-link, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-item.mega-current-page-ancestor > a.mega-menu-link {
@@ -4034,7 +4034,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
   border-color: rgba(0, 0, 0, 0);
 }
 #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Second Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -4065,7 +4065,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
   display: flex;
 }
 #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   /* Mega Menu > Menu Themes > Mega Menus > Third Level Menu Items (Hover) */
   font-weight: bold;
   text-decoration: none;
@@ -4096,7 +4096,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
   display: block;
 }
 #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:hover, #mega-menu-wrap-primary #mega-menu-primary > li.mega-menu-megamenu.mega-no-headers > ul.mega-sub-menu li.mega-menu-column > ul.mega-sub-menu > li.mega-menu-item > a.mega-menu-link:focus {
-  color: #bb2121;
+  color: #0b1f3f;
   font-weight: bold;
   text-decoration: none;
   background: white;
@@ -4376,7 +4376,7 @@ html.mega-menu-main-mega-off-canvas-open #wpadminbar {
 }
 @media only screen and (max-width: 768px) {
   #mega-menu-wrap-primary .mega-menu-toggle + #mega-menu-primary {
-    background: #bb2121;
+    background: #0b1f3f;
     padding: 10px 10px 10px 10px;
     display: none;
     position: absolute;
@@ -4481,7 +4481,7 @@ html.mega-menu-primary-off-canvas-open #wpadminbar {
 #mega-menu-wrap-primary .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner, #mega-menu-wrap-primary .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::before, #mega-menu-wrap-primary .mega-menu-toggle .mega-toggle-block-1 .mega-toggle-animated-inner::after {
   width: 40px;
   height: 4px;
-  background-color: #bb2121;
+  background-color: #0b1f3f;
   border-radius: 4px;
   position: absolute;
   transition-property: transform;
@@ -4538,7 +4538,7 @@ html.mega-menu-primary-off-canvas-open #wpadminbar {
   }
   .mega-menu-wrap .mega-menu > li.mega-menu-item.red-button > a.mega-menu-link span.red-button-span {
     padding: 10px 15px;
-    background-color: #bb2121;
+    background-color: #0b1f3f;
     color: #FFF;
     border-radius: 8px;
   }

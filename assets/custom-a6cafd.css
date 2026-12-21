@@ -26,7 +26,7 @@
     background:#a7a7a7 !important;
 }
 .tc-social .btn:hover, .btn .fa-envelope:hover, .btn .fa-linkedin-in:hover{
-    background:#bb2121 !important;
+    background:#0b1f3f !important;
     -webkit-transition: none !important;
     transition: none !important;
 }
@@ -405,7 +405,7 @@ ul.list-with-checkmark  li:before {
     font-weight: 400;
     content: "\f058";
     vertical-align: middle;
-    color: #bb2121;
+    color: #0b1f3f;
     position: absolute;
     left: 0;
 }
@@ -425,7 +425,7 @@ ul.list-with-checkmark  li:before {
 .more-about-us-col a.button{
 	color: #fff;
     text-decoration: none;
-    background: #bb2121;
+    background: #0b1f3f;
     padding: 10px 50px;
     -webkit-border-radius: 8px;
     -moz-border-radius: 8px;
@@ -467,7 +467,7 @@ ul.list-with-checkmark  li:before {
 .services-list-countries li a:hover {
 	text-decoration: underline;
 	font-weight: bold;
-	color:#bb2121
+	color:#0b1f3f
 }
 .entry-content h2 {
     margin: 30px 0;
@@ -487,14 +487,14 @@ ul.two-columns {
   -webkit-columns: 2;
   -moz-columns: 2;
 }
-.circle-child li::marker, .disc li::marker {color:#bb2121}
+.circle-child li::marker, .disc li::marker {color:#0b1f3f}
 ol.lower-alpha, ol.lower-alpha li, ul.circle ol.lower-alpha,  .single.category-blogs .site-inner .entry-content ul.circle li ol.lower-alpha li, 
 .single.category-blogs .site-inner .entry-content ol.lower-alpha li {list-style-type: lower-alpha !important;}
  .single.category-blogs .site-inner .entry-content ul.circle li ol.lower-roman li, .single.category-blogs .site-inner .entry-content ul.circle ol.lower-alpha ol.lower-roman li, .single.category-blogs .site-inner .entry-content ol.lower-alpha li ol.lower-roman li {list-style-type: lower-roman !important;}
 
 .single.category-blogs .site-inner .entry-content ol.lower-alpha li::marker,  
 .single.category-blogs .site-inner .entry-content ol.lower-roman li::marker {
-  font-weight: bold;color: #bb2121;
+  font-weight: bold;color: #0b1f3f;
 }
 ul.two-columns li {
     text-align: left !important;
@@ -520,7 +520,7 @@ ul.circle li:before, ol.number ul li:before, ul ul.circle-child li:before {
     left: 0;
     top: 0;
     margin-top: 9px;
-    background: #bb2121;
+    background: #0b1f3f;
     display: inline-block;
     position: absolute;
     /*border-radius: 50%;*/
@@ -560,7 +560,7 @@ ol.number li, .single.category-blogs .site-inner .entry-content ul.circle li ol.
 }
 ol.number li::before, .single.category-blogs .site-inner .entry-content ul.circle li ol.number li::before {
     content: counter(number)".";
-    color: #bb2121;
+    color: #0b1f3f;
     font-weight: bold;
     margin-right: 0.5rem;
     position: absolute;
@@ -584,7 +584,7 @@ ol.lower-roman li {
 }
 ol.lower-roman li:before{
     /*
-    color: #bb2121;
+    color: #0b1f3f;
 	content: counter(item, lower-roman) "."; 
     counter-increment: item;
     position: absolute;
@@ -661,7 +661,7 @@ margin-top: 0 !important;
 .table-row.header {
   font-weight: 900;
   color: #ffffff;
-  background: #bb2121;
+  background: #0b1f3f;
 }
 
 .row.blue {
@@ -755,7 +755,7 @@ margin-top: 0 !important;
 	margin-bottom: 30px;
 }
 .more-about-us-col h3:hover {
-    color:#bb2121;
+    color:#0b1f3f;
 }
 .more-about-us-col p:last-child {
 	margin-top: auto;
@@ -768,7 +768,7 @@ margin-top: 0 !important;
     text-align: center;
 }
 .more-about-us-col .button:hover {
-    background: #bb2121 !important;
+    background: #0b1f3f !important;
 }
 .more-about-us-col:not(:last-of-type) {
     padding-right: 40px;
@@ -940,7 +940,7 @@ a.banner_btn {
 }
 a.banner_btn:hover {
     background: #fff  !important;
-    color: #bb2121 !important;
+    color: #0b1f3f !important;
 }
 
 body.sidebar-content.innerpage .entry_content .cta-box {
@@ -950,7 +950,7 @@ body.sidebar-content.innerpage .entry_content .cta-box h2 {
     font-size: 28px;
 }
 .red, .red-text {
-    color: #bb2121 !important;
+    color: #0b1f3f !important;
 }
 .article-cta {
 margin-top:30px
@@ -972,7 +972,7 @@ border-radius: 12px;
     text-decoration: none!important;
     -webkit-transition: background-color .1s,box-shadow .1s,color .1s;
     transition: background-color .1s,box-shadow .1s,color .1s;
-    background-color: #bb2121;
+    background-color: #0b1f3f;
     border-color: rgba(0,0,0,0);
     color: #fff;
     display: block;
@@ -1005,7 +1005,7 @@ border-radius: 12px;
 .button.read-more {
 	color: #fff;
     text-decoration: none;
-    background: #bb2121;
+    background: #0b1f3f;
     padding: 10px 50px;
     -webkit-border-radius: 8px;
     -moz-border-radius: 8px;
@@ -1200,7 +1200,7 @@ ul.list-tags {
     border: 1px solid #d1d7dc;
     border-radius: 100px;
     font-weight: 700;
-    color: #bb2121;
+    color: #0b1f3f;
     padding: 10px 16px;
     font-size: 17px;
     transition: color .15s ease-in-out,background-color .15s ease-in-out,border-color .15s ease-in-out,box-shadow .15s ease-in-out;
@@ -1256,7 +1256,7 @@ ul.list-tags {
 	font-weight: 500;
 }
 .explore .explore-boxes a:hover {
-	background: #bb2121;
+	background: #0b1f3f;
 	color: #fff;
 }
 .explore .explore-boxes h3 {
@@ -1265,7 +1265,7 @@ ul.list-tags {
 }
 
 .cta-box {
-	background: #bb2121;
+	background: #0b1f3f;
     display: flex;
     align-items: center;
     width: 100%;
@@ -1381,11 +1381,11 @@ h3.section-team i {padding-right: 20px;}
 	text-decoration: none !important;
 }
 .su-posts.team .team-col h3:hover {
-    color:#bb2121;
+    color:#0b1f3f;
 }
 .team-content a:hover,
 .team-content h4:hover{
-	color: #bb2121 !important;
+	color: #0b1f3f !important;
 }
 .team-content h5 {
 	color: #333333;
@@ -1410,7 +1410,7 @@ a.email, a.linkedin {
 	color: #a7a7a7 !important;
 }
 a.email:hover, a.linkedin:hover {
-	color: #bb2121 !important;
+	color: #0b1f3f !important;
 }
 .designation {
     padding-bottom: 20px !important;
@@ -1514,7 +1514,7 @@ a.email:hover, a.linkedin:hover {
 	padding-right: 30px;
 }
 .button {
-	background: #bb2121;
+	background: #0b1f3f;
 	-webkit-border-radius: 8px;
 	-moz-border-radius: 8px;
 	border-radius: 8px;
@@ -1815,7 +1815,7 @@ margin-top: 0 !important;
 #gform_wrapper_35 input[type='submit'],
 .container-contact input[type='submit'],
 .gform_wrapper .gform_footer input.button, .gform_wrapper .gform_footer input[type=submit], .gform_wrapper .gform_page_footer input.button, .gform_wrapper .gform_page_footer input[type=submit]{
-	background: #bb2121;
+	background: #0b1f3f;
 	color: #fff;
 	font-size: 19px;
     font-weight: 600;
@@ -1911,8 +1911,8 @@ font-size:10px;
 	}
 	.cta-box-download {
 	    background-image: none;
-	    background-color: #bb2121;
-background-image: linear-gradient(160deg, #bb2121 0%, #e53e3e 50%, #800c0c 100%);
+	    background-color: #0b1f3f;
+background-image: linear-gradient(160deg, #0b1f3f 0%, #e53e3e 50%, #800c0c 100%);
 
 	}
 }

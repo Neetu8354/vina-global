@@ -2128,7 +2128,7 @@ textarea.w-input, textarea.w-select {
   --_colours---swatches--brand: var(--_colours---dynamic-swatches--brand--500);
   --_colours---other--warning-orange: #f5c868;
   --_colours---other--warning-yellow: #ffea43;
-  --_colours---other--danger-orange: #ffad8f;
+  --_colours---other--danger-orange: #0b1f3f;
   --_colours---other--danger-red: #eb8881;
   --_colours---leading-shades--40: #fff6;
   --_colours---swatches--accent-yellow: #fedf89;
@@ -2557,7 +2557,7 @@ figcaption {
   --_colours---swatches--brand: var(--_colours---dynamic-swatches--brand--500);
   --_colours---other--warning-orange: #f5c868;
   --_colours---other--warning-yellow: #ffea43;
-  --_colours---other--danger-orange: #ffad8f;
+  --_colours---other--danger-orange: #0b1f3f;
   --_colours---other--danger-red: #eb8881;
   --_colours---leading-shades--40: #fff6;
   --_colours---swatches--accent-yellow: #fedf89;
@@ -6503,7 +6503,7 @@ figcaption {
   --_colours---swatches--brand: var(--_colours---dynamic-swatches--brand--500);
   --_colours---other--warning-orange: #f5c868;
   --_colours---other--warning-yellow: #ffea43;
-  --_colours---other--danger-orange: #ffad8f;
+  --_colours---other--danger-orange: #0b1f3f;
   --_colours---other--danger-red: #eb8881;
   --_colours---leading-shades--40: #0006;
   --_colours---swatches--accent-yellow: #615a45;
@@ -6928,7 +6928,7 @@ figcaption {
 }
 
 .form_message-2.error {
-  background-color: #ffa18a;
+  background-color: #0b1f3f;
 }
 
 .div-block-285 {

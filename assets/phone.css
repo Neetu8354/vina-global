@@ -1,4 +1,4 @@
 .iti { width: 100%; }
 .iti input[data-incorp-phone] { width: 100%; box-sizing: border-box; }
 .iti__dropdown-content { z-index: 100000; }
-.incorp-test-banner { padding: 14px 18px; background: #fff3d6; border-left: 4px solid #bb2121; color: #222; margin-bottom: 24px; }
+.incorp-test-banner { padding: 14px 18px; background: #fff3d6; border-left: 4px solid #0b1f3f; color: #222; margin-bottom: 24px; }
