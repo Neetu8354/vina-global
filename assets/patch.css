@@ -781,7 +781,7 @@ figure:has(img[src*="checklist-mockup"], img[src*="Mockup_Checklist-VN-Business-
 img[src*="checklist-mockup"], img[src*="Mockup_Checklist-VN-Business-Setup"], img[src*="Free-Book-Cover-Mockup"] { display:none !important; }
 
 /* Remove dead social icon links (facebook/linkedin/#) */
-.social-list, .wp-block-social-links { display:none !important; }
+.wp-block-social-links { display:none !important; }
 
 /* Remove remaining old-brand branded images (brochures, promos, event banners, article covers) */
 img[src*="InCorp-"], img[src*="incorp-"], img[src*="InCorpx"], img[src*="img-incorp"], img[src*="One-InCorp"], img[src*="InCorp_"],
