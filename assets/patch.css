@@ -371,6 +371,10 @@ li.red-button > a {
   inset: 0;
   background: rgba(11, 31, 63, 0.78);
 }
+/* homepage hero: lighter overlay so the skyline poster shows through */
+body.home .home-1 .wp-block-getwid-section__background::after {
+  background: rgba(11, 31, 63, 0.45) !important;
+}
 /* hero red->transparent gradient overlay -> navy */
 .home-1 > .wp-block-getwid-section__wrapper > .wp-block-getwid-section__inner-wrapper > .wp-block-getwid-section__background-holder > .wp-block-getwid-section__foreground,
 .home-2 > .wp-block-getwid-section__wrapper > .wp-block-getwid-section__inner-wrapper > .wp-block-getwid-section__background-holder > .wp-block-getwid-section__foreground {
