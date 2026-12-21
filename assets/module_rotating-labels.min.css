@@ -1,0 +1,1 @@
+.rotating-text-container{height:2.86688rem;overflow:hidden;position:relative}.rotating-text{bottom:0;left:0;line-height:1.3;margin-bottom:0;position:absolute;right:0;transition:transform .3s ease}.rotating-text:not(.active){transform:translateY(100%)}@media screen and (min-width:768px){.rotating-text-container{height:3.9rem}}

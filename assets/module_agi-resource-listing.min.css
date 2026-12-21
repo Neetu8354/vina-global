@@ -1,0 +1,1 @@
+.resource-listing-item{background-color:var(--bg-green-light);border-radius:var(--border-radius);transition:all .3s ease}.resource-listing-item:hover{background-color:var(--bg-orange-light)}.resource-listing-item-tag-container{display:flex;justify-content:center}.resource-listing-item-tag-container .tag-label{border-top-left-radius:0;border-top-right-radius:0}

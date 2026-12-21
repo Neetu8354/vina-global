@@ -1,0 +1,1 @@
+.agi-text-fade{display:flex;flex-wrap:wrap;gap:8px}.agi-text-fade__item{display:inline-block;opacity:0;transform:translateY(16px);transition-duration:.6s;transition-property:opacity,transform;transition-timing-function:ease-out}.agi-text-fade__item.is-visible{opacity:1;transform:translateY(0)}

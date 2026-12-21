@@ -1,0 +1,546 @@
+/* Static-snapshot patch: fixes for visuals that depended on JavaScript.
+   Everything is plain CSS — no scripts, no actions. */
+
+/* Scroll/reveal animation libs (wow.js, animate.css) leave elements invisible
+   until JS reveals them — force them visible. */
+.wow,
+.animated,
+[data-wow-duration],
+[data-wow-delay] {
+  visibility: visible !important;
+  opacity: 1 !important;
+  animation: none !important;
+}
+
+/* Getwid sliders/carousels never get initialized without JS.
+   The bundled getwid CSS already hides all but the first slide when
+   .slick-initialized is missing; these rules make that behavior explicit
+   and prevent stacked/overflowing slides. */
+.wp-block-getwid-content-slider__wrapper:not(.slick-initialized),
+.wp-block-getwid-post-carousel__wrapper:not(.slick-initialized),
+.wp-block-getwid-images-slider__wrapper:not(.slick-initialized),
+.swiper-wrapper:not(.swiper-initialized) {
+  display: flex !important;
+  overflow: hidden !important;
+}
+.wp-block-getwid-content-slider__wrapper:not(.slick-initialized) > * ,
+.wp-block-getwid-images-slider__wrapper:not(.slick-initialized) > * {
+  flex: 0 0 100% !important;
+  max-width: 100% !important;
+}
+.wp-block-getwid-content-slider__wrapper:not(.slick-initialized) > *:not(:first-child),
+.wp-block-getwid-images-slider__wrapper:not(.slick-initialized) > *:not(:first-child) {
+  display: none !important;
+}
+/* Post carousel: show a 3-up row on desktop, 1-up on mobile */
+.wp-block-getwid-post-carousel__wrapper:not(.slick-initialized) > * {
+  flex: 0 0 33.333% !important;
+  max-width: 33.333% !important;
+  display: block !important;
+}
+.wp-block-getwid-post-carousel__wrapper:not(.slick-initialized) > *:nth-child(n+4) {
+  display: none !important;
+}
+@media (max-width: 768px) {
+  .wp-block-getwid-post-carousel__wrapper:not(.slick-initialized) > * {
+    flex: 0 0 100% !important;
+    max-width: 100% !important;
+  }
+  .wp-block-getwid-post-carousel__wrapper:not(.slick-initialized) > *:nth-child(n+2) {
+    display: none !important;
+  }
+}
+
+/* Swiper fallback: first slide only */
+.swiper-wrapper:not(.swiper-initialized) > *:not(:first-child) {
+  display: none !important;
+}
+
+/* Slider arrows/dots that need JS — hide them */
+.slick-arrow,
+.slick-dots,
+.wp-block-getwid-content-slider .slick-prev,
+.wp-block-getwid-content-slider .slick-next,
+.swiper-button-prev,
+.swiper-button-next,
+.swiper-pagination {
+  display: none !important;
+}
+
+/* Inert links: keep pointer styling consistent with a static snapshot */
+a:not([href]) {
+  cursor: default;
+}
+
+/* Accordion/tabs content that JS would reveal — show first panel, keep the
+   rest accessible by stacking (no hidden traps) */
+.wp-block-getwid-accordion:not(.ui-accordion) .wp-block-getwid-accordion__content {
+  display: block !important;
+}
+
+/* Fluent Forms: strip spinner/loading states that JS toggles */
+.ff-el-form-control:focus {
+  outline: none;
+}
+
+/* Sticky/fixed elements that JS positions can overlap content when frozen */
+.genesis-nav-menu .sub-menu {
+  z-index: 999;
+}
+
+/* Mobile header: the theme hides .mainheader below 768px expecting the
+   JS-driven mobile menu (mobmenu) to take over. Without JS, show a slim
+   logo-only header bar instead so the page keeps its branding. */
+@media screen and (max-width: 768px) {
+  .mainheader {
+    display: block !important;
+    position: static !important;
+    min-height: 65px;
+    background: #fff;
+  }
+  .mainheader .header-widget-area,
+  .mainheader #primary-navbar,
+  .mainheader .searchicon {
+    display: none !important;
+  }
+  .mainheader .title-area {
+    float: none !important;
+    margin: 0 auto;
+  }
+  /* Theme also hides .header-top on mobile — keep it so the location
+     switcher (and call-us link) stays usable without the JS mobmenu */
+  .header-top,
+  .header-top .widget_custom_html,
+  .header-top .widget-wrap,
+  .header-top #custom_html-2 {
+    display: block !important;
+  }
+}
+
+/* ============ "Choose Location" pure-CSS dropdown (no JS) ============ */
+.loc-dropdown {
+  position: relative;
+  display: inline-block;
+}
+.loc-cb {
+  position: absolute !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none;
+}
+.loc-summary {
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 2px 14px 2px 0;
+  font-size: 13px;
+  font-weight: 500;
+  color: #333;
+  user-select: none;
+}
+.loc-summary:after {
+  content: "";
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin-left: 8px;
+  border: solid #555;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg) translateY(-2px);
+}
+.loc-cb:checked ~ .loc-summary:after {
+  transform: rotate(225deg) translateY(-1px);
+}
+.loc-overlay { display: none; }
+.loc-cb:checked ~ .loc-overlay {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  cursor: default;
+}
+.loc-menu {
+  display: none;
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 6px 0;
+  position: absolute;
+  right: 0;
+  top: 100%;
+  min-width: 180px;
+  background: #fff;
+  border: 1px solid #e3e3e3;
+  border-radius: 6px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .14);
+  z-index: 10001;
+}
+.loc-cb:checked ~ .loc-menu { display: block; }
+.loc-menu li a {
+  display: block;
+  padding: 8px 16px;
+  color: #333;
+  font-size: 14px;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.loc-menu li a:hover {
+  background: #f7f7f7;
+  color: #bb2121;
+}
+/* #topbar clips absolutely-positioned children — let the dropdown overflow */
+#topbar,
+#topbar.d-flex {
+  overflow: visible !important;
+}
+/* ...and sit above .mainheader (z-index:99990) so the menu isn't hidden */
+#topbar {
+  position: relative;
+  z-index: 100000 !important;
+}
+
+/* ============ Ascentium-template pure-CSS toggles (no JS) ============
+   The newer article template drives the locations flyout, nav submenus
+   and region accordions via JS .open class flips. fix-ascentium.js
+   converted those triggers to checkbox/label pairs; these rules make
+   the checked state reproduce the .open visuals. */
+body:has(#loc-ng:checked) #header-locations-wrapper {
+  left: 0 !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+label.header-locations-trigger,
+label.locations-back-button,
+label.locations-close-button,
+label.submenu-back-button,
+label.submenu-close-button,
+label.child-trigger {
+  cursor: pointer;
+}
+/* region + submenu accordions expand when their checkbox is checked */
+.header-locations-container>li:has(.region-cb:checked)>ul,
+li.has-child:has(.region-cb:checked)>.submenu-container-level-3,
+li.has-child:has(.region-cb:checked)>.submenu-container-level-4 {
+  max-height: 1000px !important;
+  opacity: 1 !important;
+}
+.header-locations-container>li:has(.region-cb:checked)>.child-trigger:after,
+li.has-child:has(.region-cb:checked)>.child-trigger:after {
+  content: "\eb71" !important;
+}
+/* level-2 fullscreen submenu panel opens when its checkbox is checked */
+li.has-child:has(.region-cb:checked)>.submenu-container {
+  left: 0 !important;
+  height: auto !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* ============ Hide country-switcher UI entirely (Vietnam-only mirror) ============ */
+.choose-location-top,
+.loc-dropdown,
+select.choose-location,
+.header-locations-trigger,
+.locations-tablet-trigger,
+#header-locations-wrapper,
+.header-locations-mobile-title,
+#loc-ng {
+  display: none !important;
+}
+
+/* ==================== Vina Global rebrand — navy + gold ==================== */
+:root {
+  --vg-navy: #0b1f3f;
+  --vg-navy-dark: #071530;
+  --vg-gold: #c9a227;
+  --vg-cream: #e8d9b0;
+}
+
+/* header logo (legacy template uses a CSS background on .site-title a) */
+.site-title a {
+  background: url(vina-global-logo.jpeg) no-repeat left center !important;
+  background-size: contain !important;
+}
+
+/* brand color swap: original red/orange -> navy, highlights -> gold */
+a { color: var(--vg-navy); }
+a:hover { color: var(--vg-gold); }
+.top_search .search_top_toggle:hover,
+#topbar span a:hover,
+button.search_top:hover i,
+span.inc_btn a { color: var(--vg-navy) !important; }
+span.inc_btn:hover { background: var(--vg-navy); }
+
+/* buttons + accent fills */
+.inc_btn,
+.inc-btn,
+.vc_btn3,
+.wp-block-button__link,
+button.submit,
+.gform_button,
+#sidebar_country_page a.button,
+.sidebar_link_head,
+.acc_head .head_title,
+.ui-accordion-header.ui-state-active,
+.getwid-accordion__header-wrapper.ui-state-active {
+  background-color: var(--vg-navy) !important;
+  color: #fff !important;
+  border-color: var(--vg-navy) !important;
+}
+.inc_btn:hover { background-color: var(--vg-navy-dark) !important; }
+
+/* orange rebrand banner + hero accents -> navy */
+.incorp-rebrand-banner {
+  background: var(--vg-navy) !important;
+  color: var(--vg-cream) !important;
+}
+.incorp-rebrand-banner a {
+  color: var(--vg-gold) !important;
+  border-color: var(--vg-gold) !important;
+}
+.incorp-rebrand-banner .rebrand-banner-button,
+.incorp-rebrand-banner button {
+  background: var(--vg-gold) !important;
+  color: var(--vg-navy) !important;
+  border: none !important;
+}
+
+/* footer */
+.site-footer,
+footer.site-footer {
+  background: var(--vg-navy) !important;
+}
+.site-footer a:hover,
+#site-footer a:hover { color: var(--vg-gold) !important; }
+
+/* whatsapp/contact float bubble -> navy */
+.whatsapp-home,
+.contact-float {
+  background-color: var(--vg-navy) !important;
+}
+
+/* ascentium-template orange accents */
+.header-cta-button,
+.contact-us-button,
+a.menu-button,
+.menu-item.current-menu-item > a,
+.header-menu-container a:hover {
+  color: var(--vg-navy) !important;
+}
+.button-primary,
+.btn-primary {
+  background: var(--vg-navy) !important;
+  border-color: var(--vg-navy) !important;
+}
+
+/* misc red accents */
+.entry_content a,
+.sidebar_list_1 a:hover,
+.sidebar_list_2 a:hover,
+.post_time_meta a:hover {
+  color: var(--vg-navy) !important;
+}
+mark, ::selection { background: var(--vg-gold) !important; color: var(--vg-navy) !important; }
+
+/* "Make an Inquiry" nav button */
+.menu-item.red-button > a,
+li.red-button > a {
+  background: var(--vg-navy) !important;
+  color: #fff !important;
+  border-radius: 4px;
+}
+.menu-item.red-button > a:hover { background: var(--vg-gold) !important; color: var(--vg-navy) !important; }
+
+/* image caption bars (solution cards etc) */
+.wp-element-caption {
+  background: var(--vg-navy) !important;
+  color: #fff !important;
+}
+
+/* colored foreground overlays (were red) -> navy; transparent ones untouched */
+.wp-block-getwid-section__foreground[style*="background-color"] {
+  background-color: var(--vg-navy) !important;
+}
+/* hero slides whose bg image has baked-in red gradient -> navy overlay */
+.home-1 .wp-block-getwid-section__background::after,
+.home-2 .wp-block-getwid-section__background::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(11, 31, 63, 0.78);
+}
+/* hero red->transparent gradient overlay -> navy */
+.home-1 > .wp-block-getwid-section__wrapper > .wp-block-getwid-section__inner-wrapper > .wp-block-getwid-section__background-holder > .wp-block-getwid-section__foreground,
+.home-2 > .wp-block-getwid-section__wrapper > .wp-block-getwid-section__inner-wrapper > .wp-block-getwid-section__background-holder > .wp-block-getwid-section__foreground {
+  background: linear-gradient(84.49deg, #0b1f3f 21%, rgba(11, 31, 63, 0.78) 60%, rgba(11, 31, 63, 0) 100%) !important;
+}
+/* hero CTA on navy bg -> gold for contrast */
+.home-1 .wp-block-button .wp-block-button__link.has-black-background-color,
+.home-1 .wp-block-button .wp-block-button__link,
+.home-2 .wp-block-button .wp-block-button__link {
+  background-color: var(--vg-gold) !important;
+  color: var(--vg-navy) !important;
+}
+
+/* black/colored block buttons -> navy, gold hover */
+.wp-block-button__link,
+.wp-element-button,
+.bg-red-button,
+.wp-block-button .wp-block-button__link.has-black-background-color,
+a.wp-element-button.has-black-background-color {
+  background-color: var(--vg-navy) !important;
+  color: #fff !important;
+}
+.wp-block-button__link:hover,
+.wp-element-button:hover,
+.bg-red-button:hover {
+  background-color: var(--vg-gold) !important;
+  color: var(--vg-navy) !important;
+}
+
+/* red accent text -> gold on dark sections */
+.has-vivid-red-color {
+  color: var(--vg-gold) !important;
+}
+.border-red {
+  border-color: var(--vg-navy) !important;
+}
+
+/* red chrome text (breadcrumbs, post category, meta icons) -> navy */
+.post-category,
+.fbc-item a,
+.fbc-wrap a,
+.post-dates i,
+.post-meta-before-title i,
+.post-meta .fa,
+.post-meta .fas,
+.breadcrumbs a,
+.breadcrumb a {
+  color: var(--vg-navy) !important;
+}
+
+/* personal-info removal: team menus + personnel-PR cards */
+li.menu-item-object-team,
+article:has(img[src*="Cecilia-Nguyen"]),
+article:has(img[src*="Phoebe-Mai"]),
+article:has(img[src*="jack-nguyen"]) {
+  display: none !important;
+}
+
+/* hide the old-brand rebrand hero slides (images contain old names) */
+.wp-block-getwid-content-slider-slide:has(img[src*="incorp-vietnam-ascentium-vietnam"]),
+.wp-block-getwid-content-slider-slide:has(img[src*="VIA-home-instruction"]) {
+  display: none !important;
+}
+.wp-block-getwid-content-slider__wrapper:not(.slick-initialized) > .wp-block-getwid-content-slider-slide:nth-child(3) {
+  display: block !important;
+}
+
+/* ============ Pure-CSS FAQ accordions (no JS) ============ */
+
+/* Hidden checkbox that drives every FAQ toggle */
+.faq-cb {
+  position: absolute !important;
+  opacity: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  pointer-events: none;
+}
+.faq-label { cursor: pointer; }
+
+/* --- Variant A: cf-faq (ul.faqs.accordion-item) --- */
+.accordion-item > .faq-cb:checked ~ .accordion-contents {
+  display: block !important;
+}
+/* mirror the JS ".active" header state */
+.accordion-item > .faq-cb:checked ~ .question.accordion-header {
+  background-color: #fff;
+  border-radius: 0;
+}
+.accordion-item > .faq-cb:checked ~ .question.accordion-header:after {
+  background-color: #bb2121;
+  transform: rotate(135deg);
+}
+.page.guides-page .faq-container .accordion-item > .faq-cb:checked ~ .question h3,
+.page.guides-page .entry-content .accordion-area .accordion-item > .faq-cb:checked ~ .question.accordion-header,
+section.faq .accordion-area .accordion-item > .faq-cb:checked ~ .question.accordion-header {
+  color: #fff !important;
+}
+.accordion-item .question.accordion-header .faq-label {
+  display: block;
+  flex: 1 1 auto;
+}
+
+/* --- Variant B: .accordion (template_main) --- */
+.css-acc > .faq-cb:checked ~ .accordion-inner-container > main {
+  max-height: none !important;
+  opacity: 1 !important;
+  overflow: visible !important;
+  padding-bottom: 1.5rem !important;
+}
+.css-acc > .faq-cb:checked ~ .accordion-inner-container .accordion-icon:after {
+  content: "\ea2d";
+}
+.css-acc.accordion-with-background > .faq-cb:checked ~ .accordion-inner-container {
+  border-bottom: 0;
+}
+/* label replaces <button> — mirror .accordion button styling */
+.css-acc > .accordion-inner-container > label.faq-label {
+  align-items: center;
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  display: flex;
+  justify-content: space-between;
+  letter-spacing: 0;
+  margin: 0;
+  padding: 1.5rem 0;
+  position: relative;
+  text-align: left;
+  text-transform: none;
+  width: 100%;
+}
+.css-acc > .accordion-inner-container > label.faq-label,
+.css-acc > .accordion-inner-container > label.faq-label > :not(.text-white) {
+  color: var(--text-header);
+}
+
+/* --- Variant C: getwid accordion --- */
+.css-getwid-item > .faq-cb:checked ~ .wp-block-getwid-accordion__content-wrapper {
+  height: auto !important;
+  overflow: visible !important;
+}
+.css-getwid-item > .faq-cb:checked ~ .wp-block-getwid-accordion__header-wrapper .wp-block-getwid-accordion__icon.is-active {
+  display: none !important;
+}
+.css-getwid-item > .faq-cb:checked ~ .wp-block-getwid-accordion__header-wrapper .wp-block-getwid-accordion__icon.is-passive {
+  display: flex !important;
+}
+.css-getwid-item > .faq-cb:checked ~ .wp-block-getwid-accordion__header-wrapper .faq-label {
+  color: #bb2121;
+}
+/* label replaces the header <a> — mirror its layout */
+.css-getwid-item .wp-block-getwid-accordion__header .faq-label {
+  align-items: center;
+  border: 0;
+  box-shadow: none;
+  display: flex;
+  justify-content: space-between;
+  text-decoration: none !important;
+  width: 100%;
+}
+
+/* Make sure nothing remains transparent waiting for an animation trigger */
+[style*="opacity:0"], [style*="opacity: 0"] {
+  opacity: 1 !important;
+}
+[style*="visibility:hidden"], [style*="visibility: hidden"] {
+  visibility: visible !important;
+}

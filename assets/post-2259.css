@@ -1,0 +1,56 @@
+.elementor-2259 .elementor-element.elementor-element-e0b9ef8{--display:flex;--flex-direction:row-reverse;--container-widget-width:initial;--container-widget-height:100%;--container-widget-flex-grow:1;--container-widget-align-self:stretch;--flex-wrap-mobile:wrap-reverse;--gap:0px 0px;--row-gap:0px;--column-gap:0px;--margin-top:0px;--margin-bottom:0px;--margin-left:0px;--margin-right:0px;--padding-top:0px;--padding-bottom:0px;--padding-left:0px;--padding-right:0px;}/* Start custom CSS for html, class: .elementor-element-fe4cf72 */#topbar {
+
+    color: #000;
+    font-size: 14px;
+    font-weight: normal;
+    z-index: 996;
+    transition: all 0.5s;
+    justify-items: right;
+    justify-self: end;
+    background: #f8f8f8 !important;
+}
+
+#topbar .choose-location-top:before {
+
+    display: inline-block;
+    background: url(https://australia.incorp.asia/wp-content/uploads/2023/10/rect-flags-icon.png);
+    width: 73px;
+    height: 30px;
+    vertical-align: middle;
+    margin-right: 10px;
+    padding-left:52px;
+    padding-top: 5px;
+    font-weight: 500;
+    background-size: 83%;
+    background-position: 1px -41px;
+    content: "AU";
+}
+
+
+
+select.choose-location {
+    appearance: none;
+     background-image: url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAABHNCSVQICAgIfAhkiAAAAAlwSFlzAAAB2AAAAdgB+lymcgAAABl0RVh0U29mdHdhcmUAd3d3Lmlua3NjYXBlLm9yZ5vuPBoAAAGYSURBVHic7dq9TcNQFIbhF2gQHRK9BRNQsAINA1gMAHskg1BRwQA0rEDBBCB6RIkoQFAES5YVY9/P9+eYnEc6SqIUuecmxVsEnHPOOeecc5toq/O6Bg5LHCSjZ+B23Rs18L0hUzdLb7cuoP38v+v+8oHVBdxR/ttJPffATt/N7ANPBg6Zal6Ag77lG8fAu4HDxp4P4GRo+calgQPHnouxyzeuDBw61lyHLg+wCzwYOPzUeQT2lAsAqIBXA0uo8wYcqcs3ToFPA8uEzhdwNnX5xtLAQqGziLU8zC+S/owd1VwiaVTsqKxHUlDsqCxHUnDsqCxGkhQ7KmuRNCl2VBU2IilK7KhKR1LU2FGVjKRF+vWGlYqkJLGjyh1JSWNHlSuSssSOKkckZYsdVcpIyho7qlSRVCR2VBVxI6lo7KhiRZKJ2FHFiKRF7kPHNDWSTMWOSo0kk7GjCo0k07GjCokk87GjGhNJs4gd1VAkzSp2VH2RNMvYUXUjadaxo2pH0rLUIdb+WSjjZ5+zuoCb30fnnHPOOeecy+IH2GB7z9fC9k8AAAAASUVORK5CYII=);
+   
+    background-repeat: no-repeat;
+    background-position: left center;
+    background-size: 10px;
+    padding-left: 20px;
+    padding-right: 20px;
+    border: none;
+    outline: none;
+    background-color: #f8f8f8;
+    width:146px;
+    padding-top:0;
+    padding-bottom:0;
+     color: rgba(51,51,51,1.0) !important;
+    padding-left: 20px !important;
+    
+}
+
+select.choose-location option {
+    padding: 5px 20px;
+    background-color: #FFF;
+    font-size: 18px;
+    color:#333;
+}/* End custom CSS */
