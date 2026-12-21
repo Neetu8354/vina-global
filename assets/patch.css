@@ -660,6 +660,11 @@ article:has(img[src*="jack-nguyen"]) {
   display: block !important;
 }
 
+/* newsletter sidebar card: replace old-brand phone mockup with Vina Global art */
+.form-item {
+  background-image: url('subscribe-vina.png') !important;
+}
+
 /* ============ Pure-CSS FAQ accordions (no JS) ============ */
 
 /* Hidden checkbox that drives every FAQ toggle */
