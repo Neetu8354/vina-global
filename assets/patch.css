@@ -604,6 +604,33 @@ article:has(img[src*="jack-nguyen"]) {
   .vg-sub-cb { position: absolute; opacity: 0; pointer-events: none; }
   li:has(.vg-sub-cb:checked) > .vg-sub-btn::after { transform: rotate(225deg); }
   li:has(.vg-sub-cb:checked) > .sub-menu { display: block !important; }
+
+  /* Theme mega-menu CSS hides submenus with !important (desktop hover model)
+     and gives nested sub-menus min-height:380px — both must be beaten with
+     higher-specificity !important rules or the accordion leaves dead gaps */
+  #menu-main-menu.menu-item-has-children .sub-menu,
+  #menu-main-menu .menu-item-has-children .sub-menu,
+  #menu-main-menu .mega-menu-wrapper { display: none !important; }
+  #menu-main-menu li.menu-item:has(.vg-sub-cb:checked) > ul.sub-menu {
+    display: block !important;
+    min-height: 0 !important;
+    margin-top: 0 !important;
+    left: auto !important;
+    right: auto !important;
+    width: auto !important;
+  }
+  /* megamenu grid/title leftovers inside mobile items */
+  #menu-main-menu .sub-menu li { float: none !important; width: 100% !important; margin: 0 !important; }
+  #menu-main-menu .sub-menu li a { white-space: normal !important; height: auto !important; min-height: 0 !important; }
+  /* theme paints .active megamenu items white — invisible on white menu bg */
+  #menu-main-menu .sub-menu li a,
+  #menu-main-menu .sub-menu li a span,
+  #menu-main-menu .sub-menu .megamenu_title,
+  #menu-main-menu .sub-menu .megamenu_title span { color: #393939 !important; }
+  #menu-main-menu .sub-menu .red-bg,
+  #menu-main-menu .sub-menu .red-bg span,
+  #menu-main-menu .sub-menu .megamenu_title .red-bg { color: var(--vg-navy) !important; font-weight: 700; display: block; }
+  #menu-main-menu .sub-menu .menuinner_btn { display: none !important; }
 }
 
 /* Ascentium mobile menu: open wrapper when mm-cb checked */
